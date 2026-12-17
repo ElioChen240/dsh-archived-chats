@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Archived chats",
+    "description": "Manage archived chats from Settings: filter and search by project, unarchive, or permanently delete a chat's local data. Deletion requires confirmation and removes the session log, archive entries, cache, and search index; project files and other chats are left untouched."
+  }
+}
